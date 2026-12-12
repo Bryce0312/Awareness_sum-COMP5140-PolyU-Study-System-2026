@@ -1,0 +1,13 @@
+*.zip
+*.pdf
+*.ppt
+*.pptx
+*.m4a
+*.mp3
+*.wav
+assets/
+downloads/
+notes/
+COMP5140-我的复习-*.json
+Thumbs.db
+.DS_Store
